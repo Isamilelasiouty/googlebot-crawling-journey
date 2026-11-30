@@ -1,0 +1,42 @@
+{
+  "sceneId": 5,
+  "title": "Publishing a New Article: The 8-Stage Integration Workflow",
+  "totalDuration": 28,
+  "cues": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "A new article on Faceted Navigation is published. Right now, it stands isolated at the perimeter with zero internal connectivity.",
+      "keywords": ["new article", "Faceted Navigation", "isolated", "zero internal connectivity"],
+      "action": "stage_1_isolated"
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "text": "First, the engine analyzes semantic vectors and identifies closely correlated cluster pieces, calculating TF-IDF keyword overlap across older articles.",
+      "keywords": ["semantic vectors", "correlated cluster", "TF-IDF keyword overlap"],
+      "action": "stage_2_semantic_analysis"
+    },
+    {
+      "start": 12,
+      "end": 18,
+      "text": "Relevant paragraph contexts in older documents are identified, and descriptive, non-spam anchor text recommendations are generated.",
+      "keywords": ["paragraph contexts", "anchor text recommendations", "non-spam"],
+      "action": "stage_3_anchor_recommendation"
+    },
+    {
+      "start": 18,
+      "end": 23,
+      "text": "Notice the vital distinction: links transition from automated recommendation to human editorial approval before publication.",
+      "keywords": ["automated recommendation", "human editorial approval", "publication"],
+      "action": "stage_4_approval_gate"
+    },
+    {
+      "start": 23,
+      "end": 28,
+      "text": "With approved links published, the article joins the pillar cluster. The graph updates immediately, and Googlebot reaches it on the next crawl hop.",
+      "keywords": ["approved links", "pillar cluster", "graph updates", "crawl hop"],
+      "action": "stage_5_fully_integrated"
+    }
+  ]
+}

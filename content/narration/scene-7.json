@@ -1,0 +1,28 @@
+{
+  "sceneId": 7,
+  "title": "Final Strategic Synthesis: Architecture Over Arbitrary Links",
+  "totalDuration": 24,
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "Comparing disorganized ad-hoc linking against disciplined site architecture highlights the real power of technical internal linking.",
+      "keywords": ["disorganized", "disciplined site architecture", "technical internal linking"],
+      "action": "comparative_synthesis"
+    },
+    {
+      "start": 8,
+      "end": 16,
+      "text": "Strategic internal links improve URL discovery, clarify thematic hierarchy, strengthen topical entity signals, and eliminate orphan risks.",
+      "keywords": ["URL discovery", "thematic hierarchy", "entity signals", "eliminate orphan risks"],
+      "action": "highlight_benefits"
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "text": "Remember: this is an educational simulation. No internal linking strategy can guarantee search rankings or instant crawling without quality content and crawl demand.",
+      "keywords": ["educational simulation", "no guarantee", "quality content", "crawl demand"],
+      "action": "disclaimer_transparency"
+    }
+  ]
+}

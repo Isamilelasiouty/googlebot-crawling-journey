@@ -1,0 +1,28 @@
+{
+  "sceneId": 4,
+  "title": "The Orphan Page Problem: Invisible High-Value Content",
+  "totalDuration": 24,
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Observe the split-screen comparison: on the left, an orphan page floats disconnected with zero internal inbound links from the architecture.",
+      "keywords": ["orphan page", "disconnected", "zero internal inbound links"],
+      "action": "split_screen_orphans"
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "text": "Even if an orphan URL exists in an XML sitemap, crawlers cannot discover natural crawl paths to evaluate its contextual relevance or internal PageRank.",
+      "keywords": ["XML sitemap", "natural crawl paths", "contextual relevance", "PageRank"],
+      "action": "crawler_misses_orphan"
+    },
+    {
+      "start": 15,
+      "end": 24,
+      "text": "On the right, we rescue the stranded page by injecting strategic contextual links from related topic hubs, immediately integrating it into the active crawl path.",
+      "keywords": ["rescue", "strategic contextual links", "topic hubs", "active crawl path"],
+      "action": "rescue_orphan_connection"
+    }
+  ]
+}

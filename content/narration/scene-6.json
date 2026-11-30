@@ -1,0 +1,28 @@
+{
+  "sceneId": 6,
+  "title": "Whole Website Architecture: The Macro Constellation",
+  "totalDuration": 22,
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Zooming out reveals the complete digital ecosystem: homepage hub, tier-one category pillars, and granular supporting nodes.",
+      "keywords": ["homepage hub", "category pillars", "supporting nodes"],
+      "action": "macro_zoom_out"
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "text": "Notice how crawl equity circulates seamlessly through healthy clusters without pooling in dead ends or getting trapped in parameter spider webs.",
+      "keywords": ["crawl equity", "healthy clusters", "dead ends", "spider webs"],
+      "action": "crawler_full_circuit"
+    },
+    {
+      "start": 15,
+      "end": 22,
+      "text": "Search crawlers can reach any critical piece of content within two to three hops from the root, minimizing crawl discovery latency.",
+      "keywords": ["two to three hops", "root", "discovery latency"],
+      "action": "hop_depth_measurement"
+    }
+  ]
+}

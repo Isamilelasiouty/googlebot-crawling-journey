@@ -1,0 +1,28 @@
+{
+  "sceneId": 3,
+  "title": "Content Relationships: Semantic Edges & Topic Hubs",
+  "totalDuration": 22,
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Search engines do not view websites as isolated silos, but as interconnected knowledge graphs where articles form semantic clusters.",
+      "keywords": ["knowledge graphs", "articles", "semantic clusters"],
+      "action": "visualize_graph"
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "text": "Central pillar pages establish foundational authority, while supporting cluster articles explore specialized facets and pass equity bidirectionally.",
+      "keywords": ["pillar pages", "supporting cluster", "equity", "bidirectionally"],
+      "action": "pillar_cluster_flow"
+    },
+    {
+      "start": 14,
+      "end": 22,
+      "text": "As edges form progressively across shared entities and topics, Googlebot calculates topical depth, validating your site as an authoritative primary source.",
+      "keywords": ["edges", "shared entities", "topical depth", "primary source"],
+      "action": "solidify_edges"
+    }
+  ]
+}

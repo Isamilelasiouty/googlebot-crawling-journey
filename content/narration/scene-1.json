@@ -1,0 +1,28 @@
+{
+  "sceneId": 1,
+  "title": "Googlebot Enters: The Initial Seed Fetch",
+  "totalDuration": 18,
+  "cues": [
+    {
+      "start": 0,
+      "end": 5,
+      "text": "Every crawling cycle begins when Googlebot requests a known seed URL or sitemap entry point over HTTP.",
+      "keywords": ["Googlebot", "seed URL", "sitemap", "HTTP"],
+      "action": "crawler_arrival"
+    },
+    {
+      "start": 5,
+      "end": 11,
+      "text": "Upon receiving a 200 OK status code, the stream is parsed by the web rendering service, extracting raw HTML hyperlinks before rendering JavaScript.",
+      "keywords": ["200 OK", "parsed", "rendering service", "hyperlinks"],
+      "action": "parse_html"
+    },
+    {
+      "start": 11,
+      "end": 18,
+      "text": "The crawler constructs an immediate frontier queue of accessible URLs, determining which pathways will be scheduled for discovery next.",
+      "keywords": ["frontier queue", "accessible URLs", "discovery"],
+      "action": "frontier_queue"
+    }
+  ]
+}
