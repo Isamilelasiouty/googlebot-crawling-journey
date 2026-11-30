@@ -1,0 +1,201 @@
+[
+  {
+    "id": "pillar-site-architecture",
+    "slug": "modern-site-architecture-crawl-equity",
+    "title": "The Modern Guide to Site Architecture and Crawl Equity",
+    "cluster": "Site Architecture",
+    "type": "pillar",
+    "importance": 10,
+    "excerpt": "A foundational blueprint for structuring web applications and high-scale websites so search crawlers seamlessly discover, evaluate, and prioritize critical content.",
+    "content": "Site architecture is the physical and logical blueprint governing how pages connect to one another across an entire domain. When Googlebot initiates a crawl cycle, it relies on seed URLs, sitemaps, and most critically, hyperlinked HTML pathways to navigate through your digital footprint. Without clear topological hierarchy, crawl equity dissipates into low-value query parameters or dead ends. By implementing logical hub-and-spoke models, teams preserve crawl budget and ensure algorithmic crawlers understand which assets hold maximum semantic authority.",
+    "publishedAt": "2026-01-15",
+    "author": "Dr. Elena Vance, Technical SEO Architect",
+    "readTime": "8 min read",
+    "outboundLinks": [
+      "topic-clusters-hub-spoke-model",
+      "contextual-vs-navigation-links",
+      "crawl-budget-discovery-latency"
+    ]
+  },
+  {
+    "id": "art-topic-clusters",
+    "slug": "topic-clusters-hub-spoke-model",
+    "title": "Topic Clusters and Hub-and-Spoke Engineering",
+    "cluster": "Site Architecture",
+    "type": "supporting",
+    "importance": 8,
+    "excerpt": "How to group related semantic concepts around a central pillar page to build undeniable topical authority in search engines.",
+    "content": "Topic clusters transform disorganized collections of blog posts into cohesive thematic hubs. A pillar page provides high-level coverage of a core concept, while tightly connected supporting articles drill into granular subtopics. Bidirectional internal linking between cluster content signals to search engine algorithms that your domain possesses comprehensive topical breadth and depth, directly amplifying entity associations.",
+    "publishedAt": "2026-02-01",
+    "author": "Marcus Brody, Information Architect",
+    "readTime": "6 min read",
+    "outboundLinks": [
+      "modern-site-architecture-crawl-equity",
+      "semantic-content-relationships"
+    ]
+  },
+  {
+    "id": "art-contextual-nav",
+    "slug": "contextual-vs-navigation-links",
+    "title": "Contextual Links vs Navigation Links: What Googlebot Really Values",
+    "cluster": "Internal Linking Dynamics",
+    "type": "supporting",
+    "importance": 8,
+    "excerpt": "Unraveling the algorithmic difference between boilerplate header links and contextual editorial anchor text in the main body.",
+    "content": "Not all hyperlinks carry identical algorithmic weight. Boilerplate navigation links repeated across global templates assist basic crawl discovery, but contextual editorial hyperlinks within body copy carry substantially higher semantic and PageRank transmission value. When a link appears organically within a relevant paragraph, search crawlers extract topic proximity, passage context, and anchor intent.",
+    "publishedAt": "2026-02-12",
+    "author": "Sarah Lin, Senior Search Engineer",
+    "readTime": "5 min read",
+    "outboundLinks": [
+      "anchor-text-diversity-semantics",
+      "modern-site-architecture-crawl-equity"
+    ]
+  },
+  {
+    "id": "art-anchor-text",
+    "slug": "anchor-text-diversity-semantics",
+    "title": "Anchor Text Diversity and Semantic Proximity Signals",
+    "cluster": "Internal Linking Dynamics",
+    "type": "supporting",
+    "importance": 7,
+    "excerpt": "Why descriptive, human-readable anchor phrases outperform repetitive exact-match keywords and vague 'click here' links.",
+    "content": "Anchor text serves as a conceptual label for both users and search bots. Generic phrases like 'read more' or 'click here' offer zero semantic clues regarding the destination document. Conversely, over-optimizing identical exact-match anchor text can trigger internal manipulation filters. Maintaining a natural, context-rich variety of descriptive anchor text provides clarity and strengthens entity co-occurrence.",
+    "publishedAt": "2026-02-20",
+    "author": "Dr. Elena Vance, Technical SEO Architect",
+    "readTime": "6 min read",
+    "outboundLinks": [
+      "contextual-vs-navigation-links",
+      "semantic-content-relationships"
+    ]
+  },
+  {
+    "id": "art-link-distribution",
+    "slug": "internal-link-distribution-equity",
+    "title": "Internal Link Distribution and Algorithmic PageRank Flow",
+    "cluster": "Internal Linking Dynamics",
+    "type": "supporting",
+    "importance": 7,
+    "excerpt": "Visualizing how internal PageRank cascades down the website hierarchy and prevents equity dilution.",
+    "content": "PageRank is not merely an external backlink metric; it is an ongoing iterative probability distribution across a website's internal graph. Pages positioned 5 or 6 clicks away from the homepage receive infinitesimal equity. Auditing internal link distributions reveals whether high-converting or strategically critical pages are receiving adequate internal vote share.",
+    "publishedAt": "2026-03-05",
+    "author": "Marcus Brody, Information Architect",
+    "readTime": "7 min read",
+    "outboundLinks": [
+      "modern-site-architecture-crawl-equity",
+      "crawl-budget-discovery-latency"
+    ]
+  },
+  {
+    "id": "art-orphan-rescue",
+    "slug": "rescuing-orphan-pages-enterprise",
+    "title": "Rescuing Orphan Pages in Enterprise Architectures",
+    "cluster": "Orphan Recovery",
+    "type": "supporting",
+    "importance": 9,
+    "excerpt": "Diagnostic methodologies to detect, evaluate, and reintegrate unreachable orphan URLs into active crawl pathways.",
+    "content": "An orphan page is a valid, indexable URL with zero internal incoming links from anywhere on the domain. While XML sitemaps may submit them to search engines, Googlebot cannot discover them through organic hypertext crawling. Without internal links, orphan pages lack context, authority, and freshness signals. Rescuing them requires identifying the most topical parent category and inserting organic contextual links from authoritative hubs.",
+    "publishedAt": "2026-03-18",
+    "author": "Sarah Lin, Senior Search Engineer",
+    "readTime": "8 min read",
+    "outboundLinks": [
+      "modern-site-architecture-crawl-equity",
+      "breadcrumbs-hierarchical-taxonomies"
+    ]
+  },
+  {
+    "id": "art-crawl-budget",
+    "slug": "crawl-budget-discovery-latency",
+    "title": "Crawl Budget and Discovery Latency for High-Scale Websites",
+    "cluster": "Crawl Efficiency",
+    "type": "supporting",
+    "importance": 8,
+    "excerpt": "Demystifying host load limits, crawl demand, and how clean internal linking accelerates indexation.",
+    "content": "Googlebot allocates crawl capacity based on two parameters: crawl rate limit (host server capacity without degradation) and crawl demand (how frequently content changes and how popular it is). Inefficient internal link structures—such as spider traps, infinite parameter loops, and deep click depth—waste vital crawl cycles. Streamlining internal links slashes discovery latency for freshly updated content.",
+    "publishedAt": "2026-04-02",
+    "author": "Dr. Elena Vance, Technical SEO Architect",
+    "readTime": "7 min read",
+    "outboundLinks": [
+      "modern-site-architecture-crawl-equity",
+      "internal-link-distribution-equity"
+    ]
+  },
+  {
+    "id": "art-breadcrumbs",
+    "slug": "breadcrumbs-hierarchical-taxonomies",
+    "title": "Breadcrumbs and Hierarchical Taxonomies in Search",
+    "cluster": "Site Architecture",
+    "type": "supporting",
+    "importance": 6,
+    "excerpt": "Structuring dual-purpose navigation: accessible human orientation and machine-readable BreadcrumbList schema.",
+    "content": "Breadcrumb navigation provides users with an instant trail of their location within the site hierarchy and offers search engines clean bidirectional graph edges. By wrapping breadcrumb markup in BreadcrumbList schema, websites also secure enhanced breadcrumb rich snippets in search engine results pages.",
+    "publishedAt": "2026-04-14",
+    "author": "Marcus Brody, Information Architect",
+    "readTime": "5 min read",
+    "outboundLinks": [
+      "modern-site-architecture-crawl-equity",
+      "rescuing-orphan-pages-enterprise"
+    ]
+  },
+  {
+    "id": "art-semantic-relationships",
+    "slug": "semantic-content-relationships",
+    "title": "Semantic Content Relationships and Entity Linking",
+    "cluster": "Internal Linking Dynamics",
+    "type": "supporting",
+    "importance": 7,
+    "excerpt": "Moving beyond raw keyword matching toward entity-based knowledge graphs in technical SEO.",
+    "content": "Modern search algorithms understand natural language concepts through entity extraction and knowledge graphs. When you link two articles that share correlated topical entities, you reinforce the contextual validity of both documents. Intelligent internal linking mirrors a curated ontology rather than a random web of hyperlinks.",
+    "publishedAt": "2026-04-28",
+    "author": "Sarah Lin, Senior Search Engineer",
+    "readTime": "6 min read",
+    "outboundLinks": [
+      "topic-clusters-hub-spoke-model",
+      "anchor-text-diversity-semantics"
+    ]
+  },
+  {
+    "id": "art-content-decay",
+    "slug": "content-decay-pruning-linking",
+    "title": "Combating Content Decay: Auditing and Pruning Old Internal Links",
+    "cluster": "Crawl Efficiency",
+    "type": "supporting",
+    "importance": 6,
+    "excerpt": "How to periodically audit stale internal hyperlinks, 301 redirect chains, and legacy architecture baggage.",
+    "content": "As digital publications evolve, old articles often link to outdated resources or trigger unnecessary internal redirect hops. A 301 redirect chain inside your internal linking structure wastes crawl bandwidth and introduces latency. Regularly refreshing internal links to point directly to canonical targets keeps crawl graphs crisp and responsive.",
+    "publishedAt": "2026-05-10",
+    "author": "Dr. Elena Vance, Technical SEO Architect",
+    "readTime": "5 min read",
+    "outboundLinks": [
+      "crawl-budget-discovery-latency",
+      "modern-site-architecture-crawl-equity"
+    ]
+  },
+  {
+    "id": "art-orphan-checklist",
+    "slug": "lost-technical-seo-checklist",
+    "title": "The Forgotten Technical SEO Audit Checklist",
+    "cluster": "Orphan Recovery",
+    "type": "supporting",
+    "importance": 7,
+    "excerpt": "A high-value diagnostic checklist that was accidentally decoupled from the primary navigation and site architecture.",
+    "content": "A comprehensive checklist covering HTTP response headers, canonical validation, hreflang symmetry, and JavaScript hydration audits. This page is temporarily an orphan page with zero inbound internal links, representing a classic enterprise crawlability failure where valuable content remains stranded from search bots.",
+    "publishedAt": "2026-05-22",
+    "author": "Marcus Brody, Information Architect",
+    "readTime": "9 min read",
+    "outboundLinks": []
+  },
+  {
+    "id": "art-new-faceted-nav",
+    "slug": "faceted-navigation-crawl-traps",
+    "title": "Faceted Navigation and Preventing Infinite Crawl Traps",
+    "cluster": "Crawl Efficiency",
+    "type": "supporting",
+    "importance": 8,
+    "excerpt": "How e-commerce filters and dynamic faceted parameters create exponential spider traps and how canonicals and internal links solve them.",
+    "content": "Faceted navigation allows users to filter products by color, size, price, and category. However, every permutation creates millions of unique URLs. If internal links uncritically point to every filter combination, Googlebot becomes trapped in a near-infinite crawl vortex. By properly deploying robots noindex, canonical directives, and disciplined contextual linking, search architects preserve crawl equity.",
+    "publishedAt": "2026-06-01",
+    "author": "Sarah Lin, Senior Search Engineer",
+    "readTime": "7 min read",
+    "outboundLinks": []
+  }
+]
